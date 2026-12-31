@@ -1,0 +1,958 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ShoreStep — handcrafted sandals made for beach travelers. Lightweight, comfortable, and ready for every shoreline. Shop the collection.">
+  <title>ShoreStep | Sandals Made for the Shore</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Page Loader -->
+  <div class="page-loader" id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-mark">
+        <svg width="54" height="54" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 20C6 20 9 14 16 14C23 14 26 20 26 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M4 23C7 23 9.5 20 16 20C22.5 20 25 23 28 23" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="11" cy="10" r="1.5" fill="#D9A06A"/>
+          <path d="M16 5V8M12.5 6.5L14 8.5M19.5 6.5L18 8.5" stroke="#D9A06A" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <p class="loader-wordmark">Shore<span>Step</span></p>
+      <div class="loader-bar"><span class="loader-bar-fill"></span></div>
+    </div>
+  </div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#home" aria-label="ShoreStep home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 20C6 20 9 14 16 14C23 14 26 20 26 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M4 23C7 23 9.5 20 16 20C22.5 20 25 23 28 23" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="11" cy="10" r="1.5" fill="#D9A06A"/>
+          <path d="M16 5V8M12.5 6.5L14 8.5M19.5 6.5L18 8.5" stroke="#D9A06A" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-name">Shore<span class="brand-accent">Step</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Primary">
+      <ul class="nav-links">
+        <li><a class="nav-link" href="#collection">Collection</a></li>
+        <li><a class="nav-link" href="#story">Our Story</a></li>
+        <li><a class="nav-link" href="#why">Why ShoreStep</a></li>
+        <li><a class="nav-link" href="#reviews">Traveler Notes</a></li>
+        <li><a class="nav-link" href="#contact">Visit Us</a></li>
+      </ul>
+      <a class="btn btn-primary btn-small nav-cta" href="#collection">Shop the Collection</a>
+    </nav>
+  </header>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-media" aria-hidden="true">
+      <img
+        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=80"
+        alt=""
+        class="hero-img"
+        width="1800"
+        height="1200"
+        fetchpriority="high"
+        decoding="async">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-inner">
+      <p class="eyebrow hero-eyebrow">
+        <span class="eyebrow-line" aria-hidden="true"></span>
+        Made for beach travelers
+      </p>
+      <h1 class="hero-title">
+        <span class="hero-title-line">Walk light.</span>
+        <span class="hero-title-line hero-title-italic">Wander far.</span>
+      </h1>
+      <p class="hero-lead">
+        Sandals crafted for sun-soaked days, salty air, and the roads that lead to the sea.
+        Comfort you can feel from the boardwalk to the barefoot moments.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#collection">
+          <span>Explore the Collection</span>
+          <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn-ghost-light" href="#story">Our story</a>
+      </div>
+      <div class="hero-trust">
+        <div class="hero-trust-item">
+          <span class="hero-trust-num">10+</span>
+          <span class="hero-trust-label">Signature styles</span>
+        </div>
+        <div class="hero-trust-divider" aria-hidden="true"></div>
+        <div class="hero-trust-item">
+          <span class="hero-trust-num">All-day</span>
+          <span class="hero-trust-label">Cushioned comfort</span>
+        </div>
+        <div class="hero-trust-divider" aria-hidden="true"></div>
+        <div class="hero-trust-item">
+          <span class="hero-trust-num">Beach</span>
+          <span class="hero-trust-label">Ready by design</span>
+        </div>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#benefits" aria-label="Scroll to content">
+      <span class="hero-scroll-label">Scroll</span>
+      <span class="hero-scroll-line" aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <!-- ==================== BENEFITS STRIP ==================== -->
+  <div class="benefits" id="benefits" aria-label="Key benefits">
+    <div class="container">
+      <ul class="benefits-list">
+        <li class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 3c-4.5 0-8 3-8 7 0 5.5 8 11 8 11s8-5.5 8-11c0-4-3.5-7-8-7Z" stroke="currentColor" stroke-width="1.5"/><path d="M9 10c1.5-2 4.5-2 6 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </span>
+          <span class="benefit-text"><strong>Featherlight</strong><span>Easy on your feet, easy to pack</span></span>
+        </li>
+        <li class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 14c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M3 18c2 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M8 7h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </span>
+          <span class="benefit-text"><strong>Water-friendly</strong><span>Made for shorelines &amp; splash days</span></span>
+        </li>
+        <li class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+          </span>
+          <span class="benefit-text"><strong>Made with care</strong><span>Thoughtful materials, lasting comfort</span></span>
+        </li>
+        <li class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 3v3m0 12v3M4.2 7.2l2.1 2.1m11.4 5.4 2.1 2.1M3 12h3m12 0h3M6.3 16.8l-2.1 2.1m13.6-13.6-2.1 2.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5"/></svg>
+          </span>
+          <span class="benefit-text"><strong>Sun-ready grip</strong><span>Steady steps on warm sand &amp; boardwalks</span></span>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <!-- ==================== COLLECTION ==================== -->
+  <section class="section section-collection" id="collection" aria-labelledby="collection-heading">
+    <div class="container">
+      <div class="section-heading section-heading-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>The Collection</p>
+          <h2 class="section-title" id="collection-heading">Find your <span class="title-italic">shore</span> pair.</h2>
+          <p class="section-lead">Ten travel-ready styles, each crafted for comfort, grip, and that easy barefoot feeling. Pick the pair that matches your next escape.</p>
+        </div>
+        <div class="section-heading-aside">
+          <span class="collection-count"><span class="collection-count-num">10</span> curated styles</span>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <!-- Product 1 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=800&h=1000&q=80" alt="The Driftwood tan slide sandals" loading="lazy" width="800" height="1000">
+            <div class="product-media-overlay">
+              <span class="product-quick">View details</span>
+            </div>
+            <span class="product-badge">Bestseller</span>
+            <button class="product-wish" aria-label="Save The Driftwood to wishlist" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Slides</p>
+            <h3 class="product-name">The Driftwood</h3>
+            <p class="product-desc">Buttery tan slides that go from cabana to café.</p>
+            <div class="product-bottom">
+              <span class="product-price">$68</span>
+              <div class="product-swatches" aria-label="Available colors">
+                <span class="swatch" style="--swatch:#C4A07A" title="Sand"></span>
+                <span class="swatch" style="--swatch:#6B5B4B" title="Umber"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=800&h=1000&q=80&sat=-20&con=-5" alt="The Shoreline neutral slide sandals for beach days" loading="lazy" width="800" height="1000">
+            <div class="product-media-overlay">
+              <span class="product-quick">View details</span>
+            </div>
+            <button class="product-wish" aria-label="Save The Shoreline to wishlist" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Beach Day</p>
+            <h3 class="product-name">The Shoreline</h3>
+            <p class="product-desc">Easygoing comfort with a soft, cushioned footbed.</p>
+            <div class="product-bottom">
+              <span class="product-price">$74</span>
+              <div class="product-swatches" aria-label="Available colors">
+                <span class="swatch" style="--swatch:#D8C9A7" title="Natural"></span>
+                <span class="swatch" style="--swatch:#2F5D62" title="Sea"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=800&h=1000&q=80&con=-10&sat=-10" alt="The Boardwalk classic slide sandals for coastal strolls" loading="lazy" width="800" height="1000">
+            <div class="product-media-overlay">
+              <span class="product-quick">View details</span>
+            </div>
+            <span class="product-badge badge-soft">New</span>
+            <button class="product-wish" aria-label="Save The Boardwalk to wishlist" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Classic</p>
+            <h3 class="product-name">The Boardwalk</h3>
+            <p class="product-desc">Classic straps built for long coastal strolls.</p>
+            <div class="product-bottom">
+              <span class="product-price">$82</span>
+              <div class="product-swatches" aria-label="Available colors">
+                <span class="swatch" style="--swatch:#8B5E3C" title="Chestnut"></span>
+                <span class="swatch" style="--swatch:#1E1E1E" title="Black"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1562273138-f46be4ebdf33?auto=format&fit=crop&w=800&h=1000&q=80" alt="The Sunseeker minimalist sandals for warm days" loading="lazy" width="800" height="1000">
+            <div class="product-media-overlay">
+              <span class="product-quick">View details</span>
+            </div>
+            <button class="product-wish" aria-label="Save The Sunseeker to wishlist" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Minimal</p>
+            <h3 class="product-name">The Sunseeker</h3>
+            <p class="product-desc">Clean lines, all-day ease, zero fuss.</p>
+            <div class="product-bottom">
+              <span class="product-price">$64</span>
+              <div class="product-swatches" aria-label="Available colors">
+                <span class="swatch" style="--swatch:#D4A373" title="Honey"></span>
+                <span class="swatch" style="--swatch:#E8DCC8" title="Cream"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1604136172384-b2e9c43271ec?auto=format&fit=crop&w=800&h=1000&q=80" alt="The Palm easy slip-on sandals in a warm neutral tone" loading="lazy" width="800" height="1000">
+            <div class="product-media-overlay">
+              <span class="product-quick">View details</span>
+            </div>
+            <button class="product-wish" aria-label="Save The Palm to wishlist" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Slip-on</p>
+            <h3 class="product-name">The Palm</h3>
+            <p class="product-desc">Slip in, step out. Your grab-and-go beach companion.</p>
+            <div class="product-bottom">
+              <span class="product-price">$58</span>
+              <div class="product-swatches" aria-label="Available colors">
+                <span class="swatch" style="--swatch:#C9B28A" title="Dune"></span>
+                <span class="swatch" style="--swatch:#7A8B6A" title="Palm"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=800&h=1000&q=80" alt="The Horizon sandals in a warm neutral tone" loading="lazy" width="800" height="1000">
+            <div class="product-media-overlay">
+              <span class="product-quick">View details</span>
+            </div>
+            <span class="product-badge badge-soft">Traveler's pick</span>
+            <button class="product-wish" aria-label="Save The Horizon to wishlist" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Easy Wear</p>
+            <h3 class="product-name">The Horizon</h3>
+            <p class="product-desc">A relaxed pair for golden-hour walks by the water.</p>
+            <div class="product-bottom">
+              <span class="product-price">$76</span>
+              <div class="product-swatches" aria-label="Available colors">
+                <span class="swatch" style="--swatch:#8FA7B3" title="Coastal blue"></span>
+                <span class="swatch" style="--swatch:#D6C2B0" title="Blush sand"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 7 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1621665421558-831f91fd0500?auto=format&fit=crop&w=800&h=1000&q=80" alt="The Coral strap sandals for sunny beach days" loading="lazy" width="800" height="1000">
+            <div class="product-media-overlay">
+              <span class="product-quick">View details</span>
+            </div>
+            <button class="product-wish" aria-label="Save The Coral to wishlist" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Strappy</p>
+            <h3 class="product-name">The Coral</h3>
+            <p class="product-desc">Secure straps and bright energy for active beach days.</p>
+            <div class="product-bottom">
+              <span class="product-price">$72</span>
+              <div class="product-swatches" aria-label="Available colors">
+                <span class="swatch" style="--swatch:#E07A5F" title="Coral"></span>
+                <span class="swatch" style="--swatch:#F2CC8F" title="Sun"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 8 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1616627577385-5c0c4dab0257?auto=format&fit=crop&w=800&h=1000&q=80" alt="The Dune minimalist sandals in a warm sand tone" loading="lazy" width="800" height="1000">
+            <div class="product-media-overlay">
+              <span class="product-quick">View details</span>
+            </div>
+            <button class="product-wish" aria-label="Save The Dune to wishlist" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Flats</p>
+            <h3 class="product-name">The Dune</h3>
+            <p class="product-desc">Understated, elegant, and endlessly packable.</p>
+            <div class="product-bottom">
+              <span class="product-price">$60</span>
+              <div class="product-swatches" aria-label="Available colors">
+                <span class="swatch" style="--swatch:#DCC7A1" title="Sand"></span>
+                <span class="swatch" style="--swatch:#B08968" title="Clay"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 9 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1621665421558-831f91fd0500?auto=format&fit=crop&w=800&h=1000&q=80&con=-6&bri=3" alt="The Cove everyday comfort sandals" loading="lazy" width="800" height="1000">
+            <div class="product-media-overlay">
+              <span class="product-quick">View details</span>
+            </div>
+            <button class="product-wish" aria-label="Save The Cove to wishlist" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Everyday</p>
+            <h3 class="product-name">The Cove</h3>
+            <p class="product-desc">Soft footbed, secure fit. Your daily sunrise walker.</p>
+            <div class="product-bottom">
+              <span class="product-price">$66</span>
+              <div class="product-swatches" aria-label="Available colors">
+                <span class="swatch" style="--swatch:#A67C52" title="Tan"></span>
+                <span class="swatch" style="--swatch:#EFE6D8" title="White"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 10 -->
+        <article class="product-card">
+          <div class="product-media">
+            <img src="https://images.unsplash.com/photo-1604136172384-b2e9c43271ec?auto=format&fit=crop&w=800&h=1000&q=80&sat=-12&con=-4" alt="The Voyager travel-ready sandals in earthy brown" loading="lazy" width="800" height="1000">
+            <div class="product-media-overlay">
+              <span class="product-quick">View details</span>
+            </div>
+            <span class="product-badge">Limited</span>
+            <button class="product-wish" aria-label="Save The Voyager to wishlist" aria-pressed="false">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </button>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Travel</p>
+            <h3 class="product-name">The Voyager</h3>
+            <p class="product-desc">Built for the long way round. Durable, light, dependable.</p>
+            <div class="product-bottom">
+              <span class="product-price">$78</span>
+              <div class="product-swatches" aria-label="Available colors">
+                <span class="swatch" style="--swatch:#7B5B3A" title="Earth"></span>
+                <span class="swatch" style="--swatch:#3D4F4F" title="Deep sea"></span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="collection-note">
+        <p class="collection-note-text">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="vertical-align:-3px; margin-right:6px;"><path d="M12 8v5l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span>New coastal colors drop every season. <a class="inline-link" href="#newsletter">Join the list</a> to be the first to know.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== THE SHORESTEP FEEL (Visual Banner) ==================== -->
+  <section class="section section-feel" aria-labelledby="feel-heading">
+    <div class="feel-grid">
+      <div class="feel-media feel-media-a">
+        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1000&q=80" alt="Sunlit beach with turquoise water and soft sand" loading="lazy" width="1000" height="1200">
+      </div>
+      <div class="feel-content">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>The ShoreStep Feeling</p>
+        <h2 class="section-title" id="feel-heading">Made for the <span class="title-italic">long way</span> to the water.</h2>
+        <p class="feel-text">
+          The best beach days are unplanned. A morning walk that becomes an afternoon. A hidden cove you almost missed. 
+          ShoreStep sandals are built for those moments &mdash; light on your feet, sure on your step, and easy to love from the very first wear.
+        </p>
+        <div class="feel-signature">
+          <div class="feel-signature-mark" aria-hidden="true">
+            <svg width="56" height="56" viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="30" stroke="currentColor" stroke-width="1"/><path d="M20 38c4-6 10-10 12-10s8 4 12 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M18 42c5 0 8-4 14-4s9 4 14 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <p class="feel-signature-text"><span class="feel-signature-name">The ShoreStep Promise</span><span class="feel-signature-note">Comfort you can wander in.</span></p>
+        </div>
+      </div>
+      <div class="feel-media feel-media-b">
+        <img src="https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=1000&q=80" alt="Sandy beach shoreline with gentle waves" loading="lazy" width="1000" height="1200">
+        <div class="feel-badge">
+          <span class="feel-badge-top">est.</span>
+          <span class="feel-badge-main">2018</span>
+          <span class="feel-badge-bottom">by the coast</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY SHORESTEP ==================== -->
+  <section class="section section-why" id="why" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="section-heading section-heading-center">
+        <p class="eyebrow eyebrow-center"><span class="eyebrow-line" aria-hidden="true"></span>Why ShoreStep<span class="eyebrow-line" aria-hidden="true"></span></p>
+        <h2 class="section-title" id="why-heading">Little details. <span class="title-italic">Big</span> difference.</h2>
+        <p class="section-lead">Every pair is designed with the beach traveler in mind &mdash; from the first step on the sand to the last walk home.</p>
+      </div>
+
+      <div class="why-grid">
+        <article class="why-card">
+          <div class="why-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 16l4-8 4 5 4-7 4 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 20h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="why-title">Cushioned footbed</h3>
+          <p class="why-text">A soft, supportive base that keeps you comfortable from sunrise walks to sunset markets.</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v4m0 10v4M5 7l2.5 2.5M16.5 14.5 19 17M3 12h4m10 0h4M7.5 14.5 5 17M16.5 9.5 19 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3 class="why-title">Breathable &amp; quick-dry</h3>
+          <p class="why-text">Materials that love the water as much as you do. Splash, dry, and keep going.</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 8c0-3 2.5-5 5-5s5 2 5 5c0 4-5 8-5 8S7 12 7 8Z" stroke="currentColor" stroke-width="1.5"/><path d="M9 18h6M10 21h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3 class="why-title">Effortless style</h3>
+          <p class="why-text">Clean, coastal silhouettes that pair with everything in your travel bag.</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12c0 4.4-3.6 8-8 8s-8-3.6-8-8 3.6-8 8-8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M15 5l3-2 1 3.5-3.5 1L15 5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3 class="why-title">Made to last</h3>
+          <p class="why-text">Quality stitching and durable soles that hold up trip after trip, season after season.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== OUR STORY ==================== -->
+  <section class="section section-story" id="story" aria-labelledby="story-heading">
+    <div class="container story-layout">
+      <div class="story-media">
+        <div class="story-photo story-photo-main">
+          <img src="https://images.unsplash.com/photo-1506953823976-52e1fdc0149a?auto=format&fit=crop&w=900&q=80" alt="Tropical beach with palm trees and clear blue water" loading="lazy" width="900" height="1100">
+        </div>
+        <div class="story-photo story-photo-inset">
+          <img src="https://images.unsplash.com/photo-1520483601560-389dff434fdf?auto=format&fit=crop&w=700&q=80" alt="Relaxed beach scene with sandals by the shore" loading="lazy" width="700" height="900">
+        </div>
+        <div class="story-stamp" aria-hidden="true">
+          <span>made for</span>
+          <strong>the shore</strong>
+        </div>
+      </div>
+      <div class="story-content">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Our Story</p>
+        <h2 class="section-title" id="story-heading">Born by the coast.<br><span class="title-italic">Built for the journey.</span></h2>
+        <p class="story-lead">ShoreStep started with a simple idea: beach travelers deserve sandals that feel as good as the destination.</p>
+        <p class="story-text">
+          We were tired of choosing between sandals that looked good and sandals that could actually handle a day of exploring. So we made our own. 
+          Every ShoreStep pair blends relaxed coastal style with the comfort and durability real travelers need &mdash; from sandy paths and boardwalks to seaside towns and sunset dinners.
+        </p>
+        <p class="story-text">
+          We believe the best souvenirs are the memories you make. Our job is to make sure nothing gets in the way of them &mdash; especially not your shoes.
+        </p>
+        <div class="story-points">
+          <div class="story-point">
+            <span class="story-point-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M3 12h18M12 4c2.5 2.5 4 5 4 8s-1.5 5.5-4 8c-2.5-2.5-4-5-4-8s1.5-5.5 4-8Z" stroke="currentColor" stroke-width="1.2"/></svg>
+            </span>
+            <span class="story-point-text">Inspired by coastal destinations around the world</span>
+          </div>
+          <div class="story-point">
+            <span class="story-point-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </span>
+            <span class="story-point-text">Designed with comfort-first craftsmanship</span>
+          </div>
+          <div class="story-point">
+            <span class="story-point-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12l6 6L21 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="story-point-text">Made for travelers who never skip the beach walk</span>
+          </div>
+        </div>
+        <a class="btn btn-primary" href="#collection">
+          <span>Shop the collection</span>
+          <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== SHOP BY VIBE ==================== -->
+  <section class="section section-vibe" id="vibe" aria-labelledby="vibe-heading">
+    <div class="container">
+      <div class="section-heading section-heading-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Shop by Vibe</p>
+          <h2 class="section-title" id="vibe-heading">Where are your <span class="title-italic">feet</span> taking you?</h2>
+          <p class="section-lead">Every trip has a mood. Find the pair that fits yours.</p>
+        </div>
+      </div>
+
+      <div class="vibe-grid">
+        <a class="vibe-card" href="#collection">
+          <div class="vibe-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Palm-lined tropical beach at golden hour" loading="lazy" width="900" height="1100">
+            <div class="vibe-overlay"></div>
+          </div>
+          <div class="vibe-content">
+            <p class="vibe-label">The vibe</p>
+            <h3 class="vibe-title">Beach Day</h3>
+            <p class="vibe-desc">Easy, sandy, sun-soaked.</p>
+            <span class="vibe-cta">Shop the vibe <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </a>
+        <a class="vibe-card" href="#collection">
+          <div class="vibe-media">
+            <img src="https://images.unsplash.com/photo-1471922694854-ff1b63b20054?auto=format&fit=crop&w=900&q=80" alt="Ocean waves crashing on the shore at dusk" loading="lazy" width="900" height="1100">
+            <div class="vibe-overlay"></div>
+          </div>
+          <div class="vibe-content">
+            <p class="vibe-label">The vibe</p>
+            <h3 class="vibe-title">Coastal Escape</h3>
+            <p class="vibe-desc">Wander, explore, repeat.</p>
+            <span class="vibe-cta">Shop the vibe <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </a>
+        <a class="vibe-card" href="#collection">
+          <div class="vibe-media">
+            <img src="https://images.unsplash.com/photo-1520454974749-611b7248ffdb?auto=format&fit=crop&w=900&q=80" alt="Scenic coastal travel destination with blue water" loading="lazy" width="900" height="1100">
+            <div class="vibe-overlay"></div>
+          </div>
+          <div class="vibe-content">
+            <p class="vibe-label">The vibe</p>
+            <h3 class="vibe-title">Sunset Stroll</h3>
+            <p class="vibe-desc">Golden hour, good company.</p>
+            <span class="vibe-cta">Shop the vibe <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== REVIEWS / TRAVELER NOTES ==================== -->
+  <section class="section section-reviews" id="reviews" aria-labelledby="reviews-heading">
+    <div class="container">
+      <div class="section-heading section-heading-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Traveler Notes</p>
+          <h2 class="section-title" id="reviews-heading">Loved by people who <span class="title-italic">love</span> the beach.</h2>
+          <p class="section-lead">A few kind words from fellow shore wanderers.</p>
+        </div>
+        <div class="section-heading-aside reviews-rating">
+          <div class="reviews-stars" aria-label="Rated 4.9 out of 5">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D9A06A" aria-hidden="true"><path d="M12 4l2.6 5.3 5.9.9-4.3 4.1 1 5.7-5.2-2.8L6.8 20l1-5.7-4.3-4.1 5.9-.9L12 4Z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D9A06A" aria-hidden="true"><path d="M12 4l2.6 5.3 5.9.9-4.3 4.1 1 5.7-5.2-2.8L6.8 20l1-5.7-4.3-4.1 5.9-.9L12 4Z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D9A06A" aria-hidden="true"><path d="M12 4l2.6 5.3 5.9.9-4.3 4.1 1 5.7-5.2-2.8L6.8 20l1-5.7-4.3-4.1 5.9-.9L12 4Z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D9A06A" aria-hidden="true"><path d="M12 4l2.6 5.3 5.9.9-4.3 4.1 1 5.7-5.2-2.8L6.8 20l1-5.7-4.3-4.1 5.9-.9L12 4Z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#D9A06A" aria-hidden="true"><path d="M12 4l2.6 5.3 5.9.9-4.3 4.1 1 5.7-5.2-2.8L6.8 20l1-5.7-4.3-4.1 5.9-.9L12 4Z"/></svg>
+          </div>
+          <p class="reviews-rating-text"><strong>4.9 / 5</strong> average traveler rating</p>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">
+            <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <blockquote class="review-quote">
+            "I packed The Driftwood for a week in Bali and basically never took them off. They handled beach walks, markets, and dinner by the water. So comfortable."
+          </blockquote>
+          <footer class="review-author">
+            <span class="review-avatar" aria-hidden="true">M</span>
+            <div class="review-meta">
+              <cite class="review-name">Maya R.</cite>
+              <span class="review-context">Beach traveler &bull; The Driftwood</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">
+            <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <blockquote class="review-quote">
+            "Finally, sandals that actually look good AND feel good. The footbed is so soft. I wore them all day exploring the coast and my feet were happy the whole time."
+          </blockquote>
+          <footer class="review-author">
+            <span class="review-avatar" aria-hidden="true">J</span>
+            <div class="review-meta">
+              <cite class="review-name">Jordan L.</cite>
+              <span class="review-context">Weekend explorer &bull; The Boardwalk</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="review-card">
+          <div class="review-stars" aria-label="5 out of 5 stars">
+            <span aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          </div>
+          <blockquote class="review-quote">
+            "The Voyager was the best thing I packed for my island trip. Lightweight, easy to rinse off, and they still look brand new. Already eyeing my next pair."
+          </blockquote>
+          <footer class="review-author">
+            <span class="review-avatar" aria-hidden="true">S</span>
+            <div class="review-meta">
+              <cite class="review-name">Sofia T.</cite>
+              <span class="review-context">Island hopper &bull; The Voyager</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== NEWSLETTER / JOURNAL CTA ==================== -->
+  <section class="section section-newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+    <div class="newsletter-media" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1476673160081-cf065607f449?auto=format&fit=crop&w=1800&q=80" alt="" loading="lazy" width="1800" height="900">
+      <div class="newsletter-overlay"></div>
+    </div>
+    <div class="container newsletter-inner">
+      <div class="newsletter-content">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line" aria-hidden="true"></span>Join the Shore List</p>
+        <h2 class="section-title title-light" id="newsletter-heading">Get a little <span class="title-italic">sunshine</span> in your inbox.</h2>
+        <p class="newsletter-lead">Be the first to hear about new arrivals, seasonal colors, and coastal travel inspiration. No noise, just the good stuff.</p>
+        <form class="newsletter-form" id="newsletter-form" novalidate>
+          <label class="field-label" for="newsletter-email">Email address</label>
+          <div class="newsletter-field-row">
+            <input class="field-input" type="email" id="newsletter-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">
+              <span>Join the list</span>
+            </button>
+          </div>
+          <p class="form-note" id="newsletter-note" role="status" aria-live="polite">No spam, ever. Just sunny updates and new drops.</p>
+        </form>
+      </div>
+      <div class="newsletter-perks">
+        <div class="perk">
+          <span class="perk-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.9 5.9 6.1.9-4.5 4.3 1.1 6.4L12 17.8 6.4 20.5l1.1-6.4L3 9.8l6.1-.9L12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="perk-text">Early access to new drops</span>
+        </div>
+        <div class="perk">
+          <span class="perk-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M20 12v7a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M12 3v13m0 0 4-4m-4 4-4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="perk-text">Seasonal style &amp; travel tips</span>
+        </div>
+        <div class="perk">
+          <span class="perk-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+          </span>
+          <span class="perk-text">Made with love, never spam</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VISIT / CONTACT ==================== -->
+  <section class="section section-contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container contact-layout">
+      <div class="contact-intro">
+        <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>Visit &amp; Say Hello</p>
+        <h2 class="section-title" id="contact-heading">Come find us <span class="title-italic">by the shore.</span></h2>
+        <p class="section-lead">Planning a trip or looking for your perfect pair? Drop by our beachside shop or send us a note. We'd love to help you get ready for the coast.</p>
+
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.4-7-10.2a7 7 0 1 1 14 0C19 15.6 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="10" r="2.7" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">Visit the shop</p>
+              <p class="contact-card-value">12 Boardwalk Lane, Seabreeze Cove<br>Santa Monica, CA 90401</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M22 16.9v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07A19.5 19.5 0 0 1 5.17 12.8 19.8 19.8 0 0 1 2.11 4.14 2 2 0 0 1 4.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L8.09 10a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 16.9Z" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">Call us</p>
+              <p class="contact-card-value"><a class="contact-link" href="tel:+13105551234">+1 (310) 555-1234</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 7l9 7 9-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">Email</p>
+              <p class="contact-card-value"><a class="contact-link" href="mailto:hello@shorestep.co">hello@shorestep.co</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <p class="contact-card-label">Shop hours</p>
+              <p class="contact-card-value">Mon &ndash; Sat: 10:00 AM &ndash; 7:00 PM<br>Sun: 11:00 AM &ndash; 5:00 PM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <p class="contact-socials-label">Follow the journey</p>
+          <div class="social-links">
+            <a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>
+            </a>
+            <a class="social-link" href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M8 21l3-8.5m0 0c-.5-1-1-2.5-1-4 0-2.5 1.8-4 4-4 2 0 3.5 1.5 3.5 3.8 0 2.5-1.2 5.2-3.2 5.2-1 0-1.8-.6-2.1-1.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
+            <a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 3h-2.5A4.5 4.5 0 0 0 10 7.5V10H7v4h3v7h4v-7h3l1-4h-4V7.5a.5.5 0 0 1 .5-.5H17V3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-heading">
+            <p class="form-heading-title">Send us a note</p>
+            <p class="form-heading-text">We'll get back to you within 1-2 business days.</p>
+          </div>
+          <div class="field">
+            <label class="field-label" for="name">Your name</label>
+            <input class="field-input" type="text" id="name" name="name" autocomplete="name" placeholder="Your name" required>
+          </div>
+          <div class="field">
+            <label class="field-label" for="email">Email address</label>
+            <input class="field-input" type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label class="field-label" for="subject">What are you looking for?</label>
+            <div class="select-wrap">
+              <select class="field-input field-select" id="subject" name="subject">
+                <option value="general">General question</option>
+                <option value="order">Product &amp; sizing help</option>
+                <option value="visit">Planning a visit</option>
+                <option value="collab">Collaboration</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label class="field-label" for="message">Message</label>
+            <textarea class="field-input field-textarea" id="message" name="message" rows="5" placeholder="Tell us about your next beach trip..." required></textarea>
+          </div>
+          <button class="btn btn-primary btn-full" type="submit">
+            <span>Send message</span>
+            <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form-note" id="contact-note" role="status" aria-live="polite">This is a demo contact form. Your message will be shown as a confirmation here.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <div>
+          <p class="footer-cta-label">Ready for the coast?</p>
+          <h2 class="footer-cta-title">Your next favorite pair is <span class="title-italic">waiting.</span></h2>
+        </div>
+        <a class="btn btn-primary" href="#collection">
+          <span>Shop the collection</span>
+          <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="#home" aria-label="ShoreStep home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M6 20C6 20 9 14 16 14C23 14 26 20 26 20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M4 23C7 23 9.5 20 16 20C22.5 20 25 23 28 23" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="11" cy="10" r="1.5" fill="#D9A06A"/>
+                <path d="M16 5V8M12.5 6.5L14 8.5M19.5 6.5L18 8.5" stroke="#D9A06A" stroke-width="1.4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-name">Shore<span class="brand-accent">Step</span></span>
+          </a>
+          <p class="footer-tagline">Sandals made for beach travelers.<br>Walk light. Wander far.</p>
+          <div class="footer-socials social-links">
+            <a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.5"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor"/></svg>
+            </a>
+            <a class="social-link" href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M8 21l3-8.5m0 0c-.5-1-1-2.5-1-4 0-2.5 1.8-4 4-4 2 0 3.5 1.5 3.5 3.8 0 2.5-1.2 5.2-3.2 5.2-1 0-1.8-.6-2.1-1.3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </a>
+            <a class="social-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M17 3h-2.5A4.5 4.5 0 0 0 10 7.5V10H7v4h3v7h4v-7h3l1-4h-4V7.5a.5.5 0 0 1 .5-.5H17V3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-heading">Shop</p>
+          <ul class="footer-links">
+            <li><a href="#collection">The Collection</a></li>
+            <li><a href="#vibe">Shop by Vibe</a></li>
+            <li><a href="#newsletter">New Arrivals</a></li>
+            <li><a href="#story">Our Story</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-heading">Company</p>
+          <ul class="footer-links">
+            <li><a href="#story">About ShoreStep</a></li>
+            <li><a href="#why">Why ShoreStep</a></li>
+            <li><a href="#reviews">Traveler Notes</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-heading">Visit Us</p>
+          <ul class="footer-contact-list">
+            <li>12 Boardwalk Lane, Seabreeze Cove<br>Santa Monica, CA 90401</li>
+            <li><a href="tel:+13105551234">+1 (310) 555-1234</a></li>
+            <li><a href="mailto:hello@shorestep.co">hello@shorestep.co</a></li>
+            <li class="footer-hours">Mon &ndash; Sat: 10AM &ndash; 7PM<br>Sun: 11AM &ndash; 5PM</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="footer-year"></span> ShoreStep. All rights reserved.</p>
+        <p class="footer-note">A demo landing page concept for a beach sandal shop.</p>
+        <ul class="footer-bottom-links">
+          <li><a href="#home">Back to top</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PRODUCT QUICK VIEW MODAL ==================== -->
+  <div class="modal" id="product-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" id="modal-close" aria-label="Close details">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </button>
+      <div class="modal-layout">
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" width="800" height="1000">
+        </div>
+        <div class="modal-body">
+          <p class="product-category" id="modal-category"></p>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-price" id="modal-price"></p>
+          <p class="modal-desc" id="modal-desc"></p>
+          <div class="modal-details">
+            <div class="modal-detail">
+              <span class="modal-detail-label">Fit</span>
+              <span class="modal-detail-value">True to size</span>
+            </div>
+            <div class="modal-detail">
+              <span class="modal-detail-label">Best for</span>
+              <span class="modal-detail-value">Beach walks, travel, everyday warm-weather wear</span>
+            </div>
+            <div class="modal-detail">
+              <span class="modal-detail-label">Feel</span>
+              <span class="modal-detail-value">Lightweight, cushioned, easy to pack</span>
+            </div>
+          </div>
+          <p class="modal-note">This is a demo showcase. <a class="inline-link" href="#contact">Contact us</a> to ask about availability and sizing.</p>
+          <div class="modal-actions">
+            <a class="btn btn-primary" href="#contact" id="modal-inquire">Inquire about this pair</a>
+            <button class="btn btn-ghost" id="modal-wishlist" aria-pressed="false">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.5-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.5 12 21 12 21Z" stroke="currentColor" stroke-width="1.5"/></svg>
+              <span>Save to wishlist</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
